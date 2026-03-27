@@ -1,8 +1,15 @@
+
+# Infos críticas
 .env
+*.log
 
 
-# logs
+# Dependências (Não envie estas pastas!)
+node_modules/
 __pycache__/
+*.pyc
+venv/
+.venv/
 
-# local folders
-venv/.env
+# Arquivos de Sistema/IDE
+.vscode/
