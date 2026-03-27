@@ -1,0 +1,8 @@
+.env
+
+
+# logs
+__pycache__/
+
+# local folders
+venv/.env
